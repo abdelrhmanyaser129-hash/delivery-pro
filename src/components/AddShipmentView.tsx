@@ -100,8 +100,8 @@ export default function AddShipmentView({ editTarget, onSave, onCancel }: AddShi
       setErrorText('يرجى كتابة عنوان العميل بالتفصيل');
       return;
     }
-    if (!shippingCompany) {
-      setErrorText('يرجى اختيار شركة الشحن المختصة');
+    if (!shippingCompany.trim()) {
+      setErrorText('يرجى كتابة شركة الشحن المختصة');
       return;
     }
 
@@ -112,7 +112,7 @@ export default function AddShipmentView({ editTarget, onSave, onCancel }: AddShi
       orderValue: orderValue ? Number(orderValue) : null,
       pieces: pieces ? Number(pieces) : 1,
       manufacturer: manufacturer.trim(),
-      shippingCompany,
+      shippingCompany: shippingCompany.trim(),
       notes: notes.trim(),
       date,
       status,
