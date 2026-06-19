@@ -1,0 +1,8 @@
+{
+  "name": "Delivery Pro",
+  "description": "تطبيق متكامل لمندوبي الشحن لإدارة الشحنات والعملاء، تتبع الحالات، إعداد التقارير اليومية وتسهيل التواصل عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
